@@ -2,7 +2,8 @@ Welcome to the vorjdux.com wiki!
 
 .vimrc
 
-`"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+```
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => General
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
@@ -178,4 +179,5 @@ let g:airline#extensions#whitespace#enabled = 1
 let g:airline#extensions#branch#enabled = 1
 " " put a buffer list at the top
 let g:airline#extensions#tabline#enabled = 1
-let g:airline_powerline_fonts=1`
+let g:airline_powerline_fonts=1
+```
